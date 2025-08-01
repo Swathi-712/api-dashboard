@@ -12,7 +12,7 @@ URL: /api/pages
 Method: POST
 Body: JSON object with slug and components array (e.g., ImageBlock, TextSection, CTA with props)
 Sample curl: curl -X POST -H "Content-Type: application/json" -d "{\"slug\":\"home\",\"components\":[{\"type\":\"ImageBlock\",\"props\":{\"src\":\"https://picsum.photos/800/600\",\"alt\":\"Home Image\"}},{\"type\":\"TextSection\",\"props\":{\"content\":\"Welcome to Home\",\"title\":\"Info\"}},{\"type\":\"CTA\",\"props\":{\"text\":\"Home CTA\"}}]}" http://localhost:3000/api/pages
-Response: {"message": "Page created successfully at /home", "url": "/home", "timestamp": "2025-08-01T16:04:00Z", "componentsUsed": ["ImageBlock", "TextSection", "CTA"]}
+Response: {"message": "Page created successfully at /home", "url": "/home", "timestamp": "2025-08-01T12:38:00Z", "componentsUsed": ["ImageBlock", "TextSection", "CTA"]}
 
 Deployment
-Deployed at: [Insert Vercel URL after deployment]
+Deployed at: https://api-dashboard-qkpyr1ek2-swathi-thokalas-projects.vercel.app
