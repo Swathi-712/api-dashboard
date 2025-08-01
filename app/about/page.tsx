@@ -12,8 +12,8 @@ export default function About() {
       <Card title="About">
         <div className="flex flex-col items-center">
           <ImageBlock src="https://picsum.photos/800/600" alt="About Image" caption="" />
-          <TextSection content="About us" title="About" />
-          <StatsBox value="10" label="Team" />
+          <TextSection content="About Us" title="Details" />
+          <StatsBox value="100" label="Users" />
         </div>
       </Card>
     </div>
