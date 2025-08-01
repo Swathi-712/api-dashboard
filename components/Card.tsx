@@ -1,0 +1,17 @@
+"use client";
+import React from 'react';
+
+interface CardProps {
+  title: string;
+  children: React.ReactNode;
+  className?: string;
+}
+
+export default function Card({ title, children, className = '' }: CardProps) {
+  return (
+    <div className={`bg-white shadow-lg rounded-lg p-6 ${className}`}>
+      <h2 className="text-2xl font-bold mb-4 text-gray-800">{title}</h2>
+      {children}
+    </div>
+  );
+}
